@@ -35,7 +35,7 @@ MONTH_FILES = {
     "August": "August_incentives.xlsx",  # full month now (PAYABLE_DAYS=31), pulled live from Jarvis
     "September": "September_incentives.xlsx",  # full month (PAYABLE_DAYS=30), pulled live from Jarvis through Sep 30
     "October": "October_incentives.xlsx",  # full month (PAYABLE_DAYS=31), pulled live from Jarvis through Oct 31
-    "November (1-14)": "November_incentives.xlsx",  # partial month, pulled live from Jarvis through Nov 14
+    "November": "November_incentives.xlsx",  # full month, pulled live from Jarvis through Nov 30
     "December (1-14)": "December_incentives.xlsx",  # partial month, pulled live from Jarvis through Dec 14
 }
 
@@ -55,6 +55,7 @@ SHARE_FILES = {
     "August": "August_share.xlsx",
     "September": "September_share.xlsx",
     "October": "October_share.xlsx",
+    "November": "November_share.xlsx",
     "December (1-14)": "December_share.xlsx",
 }
 
