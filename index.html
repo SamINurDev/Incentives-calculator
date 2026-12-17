@@ -334,8 +334,8 @@ const BOARDS = {"April":{"Salon Nails":[{"n":"Rianah Cagadas","e":1070.0,"r":4.9
       var isMine = c.cat === myCat;
       return '<li class="' + (isMine ? 'mine' : '') + '">' +
         (CAT_LABELS[c.cat] || c.cat) + (isMine ? '<span class="tag">Your category</span>' : '') +
-        ': once you pass about ' + c.threshold + ' jobs in a month (roughly SAR 15,000 in total job ' +
-        'value), you earn 3% commission on the value of every job above that.' +
+        ': once you achieve ' + c.threshold + ' jobs or a total job value above SAR 15,000 in a month, ' +
+        'you earn 3% of the amount above SAR 15,000.' +
       '</li>';
     }).join('');
   }
