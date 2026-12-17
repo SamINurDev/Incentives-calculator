@@ -34,9 +34,8 @@ MONTH_FILES = {
     "July": "July_incentives.xlsx",
     "August": "August_incentives.xlsx",  # full month now (PAYABLE_DAYS=31), pulled live from Jarvis
     "September": "September_incentives.xlsx",  # full month (PAYABLE_DAYS=30), pulled live from Jarvis through Sep 30
-    "October": "October_incentives.xlsx",  # full month (PAYABLE_DAYS=31), pulled live from Jarvis through Oct 31
-    "November": "November_incentives.xlsx",  # cycle Oct 15 - Nov 14 (incentive cycle is now 15th-14th)
-    "December": "December_incentives.xlsx",  # cycle Nov 15 - Dec 14
+    "October 15th - November 14th": "November_incentives.xlsx",  # 15th-14th cycle (file holds Oct 15 - Nov 14)
+    "November 15th - December 14th": "December_incentives.xlsx",  # 15th-14th cycle (file holds Nov 15 - Dec 14)
 }
 
 # Share-profile ("visiting card") incentive -- SAR 50 per new customer who
@@ -54,9 +53,8 @@ SHARE_FILES = {
     "July": "July_share.xlsx",
     "August": "August_share.xlsx",
     "September": "September_share.xlsx",
-    "October": "October_share.xlsx",
-    "November": "November_share.xlsx",
-    "December": "December_share.xlsx",
+    "October 15th - November 14th": "November_share.xlsx",
+    "November 15th - December 14th": "December_share.xlsx",
 }
 
 BENCHMARK_PERCENTILE = 80
