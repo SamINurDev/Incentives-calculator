@@ -58,7 +58,7 @@ SHARE_FILES = {
 }
 
 BENCHMARK_PERCENTILE = 80
-CATEGORIES = ["Salon Nails", "Spa for Women", "Advanced Facecare", "Hair for Women"]
+CATEGORIES = ["Salon Nails", "Spa for Women", "Advanced Facecare", "Hair for Women", "Massage for Men"]
 LEADERBOARD_TOP_N = 10
 PEER_WINDOWS = [10, 25, 40]
 MIN_PEERS = 8
